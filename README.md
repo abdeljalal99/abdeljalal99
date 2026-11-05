@@ -10,6 +10,7 @@ Backend developer based in Murcia, Spain. I build cloud platforms with Python, F
 
 ## Projects
 - [he80-web-driver](https://github.com/abdeljalal99/he80-web-driver): an unofficial in-browser driver for the Epomaker HE80 keyboard, built with React, TypeScript and WebHID.
+- [linkedin-jobs-exporter](https://github.com/abdeljalal99/linkedin-jobs-exporter): a Chrome extension that exports LinkedIn job search results to CSV, JSON, Markdown and more.
 
 ## Beyond work
 I run a Proxmox home lab to experiment with virtualization and networking.
